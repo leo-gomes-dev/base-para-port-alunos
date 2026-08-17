@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://jsdelivr.net"
+      rel="stylesheet"
+      integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx"
+      crossorigin="anonymous"
+    />
+    <title>Leo Gomes - Portfolio</title>
+    <link rel="stylesheet" href="main.css" />
+    <link id="themestyle" rel="stylesheet" type="text/css" href="default.css" />
+  </head>
+  <body>
+    <!-- Barra de Navegação com Logo/Home à esquerda e Links à direita -->
+    <nav class="navigation-bar">
+      <div class="nav-container">
+        <a class="nav-logo" href="#home">Leo Gomes</a>
+        <div class="nav-links-wrapper">
+          <a class="nav-link" href="#projetos">Projetos</a>
+          <a class="nav-link" href="#sobre-mim">Sobre Mim</a>
+          <a class="nav-link" href="#habilidades">Habilidades</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Seção de Entrada (Home) com o ID mapeado -->
+    <section id="home" class="hero">
+      <div class="hero--content">
+        <div class="hero--content--intro">
+          <h1 class="intro--name">
+            Leo Gomes <br />
+            Developer
+          </h1>
+        </div>
+
+        <div class="hero--content--subheadline">
+          <h3 class="description">Fullstack Developer & Instrutor</h3>
+          <p class="slogan">
+            Transformando linhas de código em soluções de alto impacto!
+          </p>
+        </div>
+      </div>
+
+      <h5>Personalize Theme</h5>
+      <div id="theme--options--wrapper">
+        <div id="light-mode" class="theme--dot" data-mode="default"></div>
+        <div id="blue-mode" class="theme--dot" data-mode="blue"></div>
+        <div id="green-mode" class="theme--dot" data-mode="green"></div>
+        <div id="purple-mode" class="theme--dot" data-mode="purple"></div>
+      </div>
+
+      <p id="settings--note">
+        Theme settings will be saved for your next visit
+      </p>
+    </section>
+
+    <section id="projetos" class="container section--2">
+      <h3>My Projects</h3>
+      <h5>Projects That Make My Journey Worth While</h5>
+
+      <div class="projects--wrapper">
+        <div class="project--column">
+          <div class="project-thumbnail-bg">API</div>
+          <div class="project--body">
+            <h5>API E-Commerce</h5>
+          </div>
+        </div>
+
+        <div class="project--column">
+          <div class="project-thumbnail-bg">WEB</div>
+          <div class="project--body">
+            <h5>Dashboard Web</h5>
+          </div>
+        </div>
+
+        <div class="project--column">
+          <div class="project-thumbnail-bg">APP</div>
+          <div class="project--body">
+            <h5>App de Finanças</h5>
+          </div>
+        </div>
+      </div>
+
+      <div id="sobre-mim" class="about--wrapper">
+        <h3>More About Me</h3>
+        <p>
+          Desenvolvedor Full Stack apaixonado por tecnologia e educação.
+          Acredito que o código tem o poder de transformar ideias em realidade e
+          criar soluções eficientes para o mundo moderno. Experiência prática em
+          HTML, CSS, JavaScript, React, Node.js, Banco de Dados e Git/GitHub.
+        </p>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section--1">
+      <div class="skills--container">
+        <h3>My Skills</h3>
+
+        <div class="skill--wrapper">
+          <h5>JavaScript</h5>
+          <p>
+            Linguagem essencial para criar interatividade no front-end e
+            robustez no back-end com Node.js, permitindo construir aplicações
+            completas de ponta a ponta.
+          </p>
+        </div>
+
+        <div class="skill--wrapper">
+          <h5>Git and GitHub</h5>
+          <p>
+            Ferramentas fundamentais de controle de versão e trabalho em equipe,
+            essenciais para o fluxo de trabalho de qualquer desenvolvedor
+            moderno.
+          </p>
+        </div>
+
+        <div class="skill--wrapper">
+          <h5>React & Node.js</h5>
+          <p>
+            Ecossistema moderno para desenvolvimento web, unindo interfaces
+            reativas no navegador com um servidor ágil e escalável nos
+            bastidores.
+          </p>
+        </div>
+
+        <h4>Other Skills</h4>
+        <div class="other--skills--wrapper">
+          <div class="skill--tag"><span>HTML5 & CSS3</span></div>
+          <div class="skill--tag"><span>Bootstrap</span></div>
+          <div class="skill--tag"><span>SQL / NoSQL</span></div>
+          <div class="skill--tag"><span>API REST</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="main-footer">
+      <p>&copy; 2026 Leo Gomes Developer. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

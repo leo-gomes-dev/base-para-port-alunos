@@ -1,0 +1,24 @@
+body {
+  background-color: #5e3d56;
+  color: #f8f2f7;
+}
+
+.hero {
+  background-color: #7e4c74;
+  color: white;
+}
+
+.navigation-bar {
+  background-color: #462a40;
+}
+
+.project--body,
+.section--1 {
+  background-color: #6e4465 !important;
+  color: white;
+}
+
+.skill--tag {
+  background-color: #d1b5cb;
+  color: #462a40;
+}
